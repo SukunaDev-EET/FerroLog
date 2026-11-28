@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07111f">
+    <meta name="description" content="FERROLOG: uma visão prática de terminais, operações ferroviárias e integração logística no Brasil.">
+    <title>FERROLOG | Operações e logística ferroviária</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#inicio" class="logo" aria-label="FERROLOG, início"><span class="logo-icon">◈</span> FERRO<span>LOG</span></a>
+        <nav class="menu" aria-label="Navegação principal">
+            <a href="#inicio">INÍCIO</a>
+            <a href="#sistema">O SISTEMA</a>
+            <a href="#operacoes">OPERAÇÕES</a>
+            <a href="#integracao">TRANSPORTE</a>
+            <a href="#brasil">BRASIL</a>
+        </nav>
+        <a href="maquete/maquete_ferroviaria_interativa.html" class="header-button">EXPLORAR MAQUETE <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <div class="status"><span class="status-dot"></span> FERROLOG · PROJETO DE LOGÍSTICA</div>
+                <h1>DA ORIGEM<br><span>AO DESTINO.</span></h1>
+                <p>Uma carga ferroviária depende de mais do que trilhos: envolve terminal, armazenagem, planejamento de pátio e conexão com outros meios de transporte.</p>
+                <div class="hero-buttons">
+                    <a href="#operacoes" class="btn-primary">ACOMPANHAR UM FLUXO ↓</a>
+                    <a href="maquete/maquete_ferroviaria_interativa.html" class="btn-secondary">ABRIR MAQUETE 3D ↗</a>
+                </div>
+                <div class="hero-bottom"><span>TERMINAIS</span><span>OPERAÇÃO DE CARGA</span><span>INTEGRAÇÃO MODAL</span></div>
+            </div>
+            <div class="hero-number"><span>01</span><small>FLUXO LOGÍSTICO</small></div>
+            <div class="scroll-indicator">ROLE PARA EXPLORAR ↓</div>
+        </section>
+
+        <section class="indicators" aria-label="Etapas representadas na maquete">
+            <div class="indicator"><span class="indicator-icon">▤</span><div><h3>Origem e armazenagem</h3><p>Silos e recebimento da carga.</p></div></div>
+            <div class="indicator"><span class="indicator-icon">▦</span><div><h3>Centro de distribuição</h3><p>Preparação e expedição.</p></div></div>
+            <div class="indicator"><span class="indicator-icon">▥</span><div><h3>Terminal intermodal</h3><p>Transbordo entre equipamentos.</p></div></div>
+            <div class="indicator"><span class="indicator-icon">⇢</span><div><h3>Entrega final</h3><p>Conexão rodoviária no destino.</p></div></div>
+        </section>
+
+        <section class="about section" id="sistema">
+            <div class="section-label reveal">01 / LEITURA DA MAQUETE</div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <h2>UM TERMINAL<br><span>EM CAMADAS.</span></h2>
+                    <p>A maquete do FERROLOG representa uma cadeia de cargas em que cada área cumpre uma função: receber e armazenar produtos, preparar pedidos, transferir unidades no terminal e encaminhá-las pela ferrovia.</p>
+                    <p>No pátio, trilhos, desvio e sinalização ajudam a visualizar a organização da circulação. No destino, caminhões e uma van representam a etapa de distribuição local.</p>
+                    <p class="note-inline">A maquete é conceitual e didática. Suas dimensões e operações não são um projeto de engenharia nem a reprodução exata de um terminal brasileiro.</p>
+                    <a href="maquete/maquete_ferroviaria_interativa.html" class="text-link">EXPLORAR CADA ELEMENTO NA MAQUETE →</a>
+                </div>
+                <div class="slides about-image reveal">
+                    <div class="imagens">
+                        <img src="img/images.jfif" class="slide active" alt="Trem de carga em uma ferrovia">
+                        <img src="img/images (1).jfif" class="slide" alt="Estrutura ferroviária">
+                        <img src="img/images (2).jfif" class="slide" alt="Trem ferroviário em operação">
+                        <img src="img/images (3).jfif" class="slide" alt="Transporte de cargas por ferrovia">
+                        <img src="img/images (4).jfif" class="slide" alt="Composição ferroviária de carga">
+                    </div>
+                    <div class="image-caption"><span>FERROLOG · VISÃO OPERACIONAL</span><strong>INFRAESTRUTURA E CARGA</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process section" id="operacoes">
+            <div class="section-label reveal">02 / A JORNADA OPERACIONAL</div>
+            <h2 class="section-title reveal">O QUE ACONTECE<br><span>EM CADA PONTA?</span></h2>
+            <p class="section-description reveal">A sequência abaixo acompanha o cenário ilustrado na maquete. A operação real varia conforme a carga, o terminal, os equipamentos e o contrato logístico.</p>
+            <div class="process-grid">
+                <article class="process-card reveal"><span class="process-number">01 · ORIGEM</span><div class="process-icon">▤</div><h3>RECEBER E ESTOCAR</h3><p>O produto chega à área de origem e pode ser mantido em silos ou outra estrutura de armazenagem até a programação da expedição.</p><span class="process-tag">ESTOQUE → EXPEDIÇÃO</span></article>
+                <article class="process-card reveal"><span class="process-number">02 · PREPARAÇÃO</span><div class="process-icon">⌕</div><h3>CONFERIR A REMESSA</h3><p>Equipe e sistemas do terminal organizam a carga, identificam o lote e verificam se documentação e condições de recebimento estão prontas.</p><span class="process-tag">LOTE · DOCUMENTOS · JANELA</span></article>
+                <article class="process-card reveal"><span class="process-number">03 · TRANSBORDO</span><div class="process-icon">⚙</div><h3>CARREGAR O VAGÃO</h3><p>O equipamento é escolhido conforme a unidade de carga: produtos a granel podem seguir por estruturas de transferência; contêineres exigem movimentação apropriada.</p><span class="process-tag">CARGA → COMPOSIÇÃO</span></article>
+                <article class="process-card reveal"><span class="process-number">04 · PÁTIO</span><div class="process-icon">⑂</div><h3>FORMAR E LIBERAR</h3><p>Vagões são posicionados e organizados para a viagem. Desvios e sinalização da maquete ajudam a demonstrar que o pátio também faz parte do fluxo.</p><span class="process-tag">POSICIONAMENTO · CIRCULAÇÃO</span></article>
+                <article class="process-card reveal"><span class="process-number">05 · DESTINO</span><div class="process-icon">⇢</div><h3>DESCARREGAR E CONECTAR</h3><p>No destino, a carga é transferida para armazenagem, indústria, porto ou outro transporte. A maquete destaca caminhões na distribuição final.</p><span class="process-tag">FERROVIA → PRÓXIMA ETAPA</span></article>
+            </div>
+            <div class="operation-callout reveal"><strong>Ponto de atenção</strong><p>O terminal conecta etapas que precisam ser coordenadas: disponibilidade da carga, espaço de armazenagem, equipamento de transbordo, vagões e retirada no destino. Atrasos ou falta de capacidade em uma dessas interfaces podem afetar a sequência toda. <a href="Segunda-pagina/segunda.html">Veja um guia prático de organização do terminal →</a></p></div>
+        </section>
+
+        <section class="modal-section section" id="integracao">
+            <div class="section-label reveal">03 / COMO OS MODAIS SE ENCAIXAM</div>
+            <h2 class="section-title reveal">CADA TRECHO<br><span>PEDE UMA CONEXÃO.</span></h2>
+            <p class="section-description reveal">A ferrovia pode compor uma rota com outros modais. A escolha depende da origem e do destino, da infraestrutura disponível e das características da carga.</p>
+            <div class="route-line reveal" aria-label="Exemplo conceitual de sequência multimodal">
+                <div><span>01</span><strong>CAMINHÃO</strong><small>coleta ou entrega local</small></div><i aria-hidden="true">→</i>
+                <div><span>02</span><strong>TERMINAL</strong><small>recebimento e transbordo</small></div><i aria-hidden="true">→</i>
+                <div><span>03</span><strong>FERROVIA</strong><small>trecho entre terminais</small></div><i aria-hidden="true">→</i>
+                <div><span>04</span><strong>PORTO / INDÚSTRIA</strong><small>destino ou próxima conexão</small></div>
+            </div>
+            <div class="modal-grid">
+                <article class="modal-card reveal"><div class="modal-visual road-visual"><span>🚛</span></div><div class="modal-info"><h3>PRIMEIRA E ÚLTIMA MILHA</h3><p>O caminhão pode conectar fazendas, armazéns, terminais, fábricas e centros de distribuição que não ficam junto aos trilhos.</p></div></article>
+                <article class="modal-card reveal"><div class="modal-visual railway-visual"><span>🚆</span></div><div class="modal-info"><h3>TRECHO FERROVIÁRIO</h3><p>Na maquete, a composição liga o terminal de origem ao pátio de destino. O modelo destaca vagões, desvio e sinalização como partes desse percurso.</p></div></article>
+                <article class="modal-card reveal"><div class="modal-visual port-visual"><span>⚓</span></div><div class="modal-info"><h3>PORTO OU INDÚSTRIA</h3><p>Ao chegar, a carga pode seguir para exportação, processamento industrial ou distribuição, conforme o fluxo logístico considerado.</p></div></article>
+            </div>
+            <p class="modal-note reveal">O esquema é uma possibilidade didática, não uma rota específica nem uma afirmação de que toda carga usa os mesmos modais.</p>
+        </section>
+
+        <section class="brazil section" id="brasil">
+            <div class="brazil-content reveal">
+                <div class="section-label">04 / SITUAÇÕES DE USO NO CONTEXTO BRASILEIRO</div>
+                <h2>DA PRODUÇÃO<br><span>À CADEIA DE DESTINO.</span></h2>
+                <p>O próprio projeto cita produtos agrícolas e minério de ferro entre as cargas ferroviárias e representa armazenagem, terminal, ferrovia e distribuição. Esses elementos permitem discutir dois fluxos logísticos brasileiros em nível conceitual:</p>
+                <div class="use-cases">
+                    <article><span>FLUXO ILUSTRATIVO A</span><h3>Produto agrícola</h3><p>Produção → armazenagem → coleta rodoviária ou terminal → trecho ferroviário → porto ou centro consumidor.</p></article>
+                    <article><span>FLUXO ILUSTRATIVO B</span><h3>Minério de ferro</h3><p>Área de produção → preparação e carregamento → transporte ferroviário → destino industrial ou conexão portuária.</p></article>
+                </div>
+                <p class="note-inline">São esquemas explicativos baseados nas cargas e conexões já mencionadas no projeto. Não identificam empresas, corredores, volumes ou distâncias reais.</p>
+                <a href="maquete/maquete_ferroviaria_interativa.html" class="btn-primary">VER O FLUXO NA MAQUETE ↗</a>
+            </div>
+            <div class="brazil-decoration" aria-hidden="true"><span>BR</span><span>LOGÍSTICA</span></div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#inicio" class="logo">◈ FERRO<span>LOG</span></a>
+        <p>OPERAÇÕES · TERMINAIS · INTEGRAÇÃO LOGÍSTICA</p>
+        <small>Criado por Lucas Willian, Fabricio Diniz, Luiz Otavio e Gustavo Henrique</small>
+        <small>Projeto acadêmico · Técnico em Logística · Escola Estadual de Itaúna</small>
+        <small>FERROLOG © 2026</small>
+    </footer>
+    <script src="javascript.js"></script>
+</body>
+</html>
